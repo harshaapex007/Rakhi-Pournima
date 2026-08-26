@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Raksha Bandhan ❤️</title>
+
+  <meta
+    name="description"
+    content="An interactive Raksha Bandhan digital greeting."
+  >
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- =========================
+       LOADING / INTRO SCREEN
+  ========================== -->
+
+  <div id="intro" class="intro">
+
+    <div class="intro-particles"></div>
+
+    <div class="gift" id="gift">
+
+      <div class="gift-glow"></div>
+
+      <div class="gift-box">
+        <div class="gift-lid"></div>
+        <div class="gift-body"></div>
+
+        <div class="gift-ribbon vertical"></div>
+        <div class="gift-ribbon horizontal"></div>
+
+        <div class="bow">
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+
+    </div>
+
+    <p class="intro-small">For The Soul Of My Life</p>
+
+    <h1>Oka Chinna Surprise</h1>
+
+    <button id="openGift" class="gold-button">
+      Open cheyandi ❤️
+    </button>
+
+  </div>
+
+
+  <!-- =========================
+       MAIN WEBSITE
+  ========================== -->
+
+  <main id="mainContent" class="hidden">
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+      <div class="floating-particles"></div>
+
+      <div class="hero-content">
+
+        <p class="eyebrow">
+          A Thread of love - A lifetime of memmories
+        </p>
+
+        <h1>
+          Happy
+          <span>Raksha Bandhan</span>
+        </h1>
+
+        <p class="hero-description">
+          Bandham raktham tho kaadu...manasutho erpadatundhi and elanti situation ayina,
+          "I'm always here for you."
+        </p>
+
+        <button
+          class="scroll-button"
+          id="startExperience"
+        >
+          Start Cheddamaa...
+          <span>↓</span>
+        </button>
+
+      </div>
+
+      <div class="scroll-indicator">
+        SCROLL TO CONTINUE
+      </div>
+
+    </section>
+
+
+    <!-- RAKHI INTERACTION -->
+
+    <section class="rakhi-section" id="rakhiSection">
+
+      <div class="section-heading">
+
+        <p class="eyebrow">THE DIVINE BOND</p>
+
+        <h2>
+          Tie the <span>Rakhi</span>
+        </h2>
+
+        <p>
+          Drag the Rakhi into the circle...ee long distance ni ela cover chesedham.
+        </p>
+
+      </div>
+
+
+      <div class="rakhi-area">
+
+        <!-- Decorative background -->
+
+        <div class="circle-decoration circle-one"></div>
+        <div class="circle-decoration circle-two"></div>
+
+
+        <!-- Wrist -->
+
+        <div
+          class="wrist"
+          id="wrist"
+        >
+
+          <div class="wrist-skin"></div>
+
+          <div
+            class="rakhi-target"
+            id="rakhiTarget"
+          >
+            <span>Place Rakhi Here</span>
+          </div>
+
+        </div>
+
+
+        <!-- Draggable Rakhi -->
+
+        <div
+          class="rakhi"
+          id="rakhi"
+          draggable="true"
+          aria-label="Drag Rakhi"
+        >
+
+          <div class="rakhi-thread left"></div>
+          <div class="rakhi-thread right"></div>
+
+          <div class="rakhi-medallion">
+
+            <div class="rakhi-center">
+              ✦
+            </div>
+
+            <span class="gem gem-one"></span>
+            <span class="gem gem-two"></span>
+            <span class="gem gem-three"></span>
+            <span class="gem gem-four"></span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <div class="instruction" id="instruction">
+        ✨ Drag the Rakhi onto the wrist
+      </div>
+
+      <div
+        class="success-message"
+        id="successMessage"
+      >
+        <span>✓</span>
+        Rakhi kattesavu!!
+    </div>
+
+    </section>
+
+
+    <!-- PERSONALIZATION -->
+
+    <section
+      class="personal-section"
+      id="personalSection"
+    >
+
+      <div class="section-heading">
+
+        <p class="eyebrow">
+          MAKE IT TO UR OWN
+        </p>
+
+        <h2>
+          One special message,
+          <span>just ne kosam</span>
+        </h2>
+
+        <p>
+          Ne peru enter chesi chudu and you will see the magic...
+        </p>
+
+      </div>
+
+
+      <div class="name-form">
+
+        <label for="siblingName">
+          Myhh Chinni Pranam's name
+        </label>
+
+        <div class="input-wrapper">
+
+          <input
+            id="siblingName"
+            type="text"
+            maxlength="30"
+            placeholder="Enter their name..."
+            autocomplete="off"
+          >
+
+          <span>❤️</span>
+
+        </div>
+
+        <button
+          id="createCard"
+          class="gold-button"
+        >
+          See The Magic...
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- CARD -->
+
+    <section
+      class="card-section"
+      id="cardSection"
+    >
+
+      <p class="eyebrow">
+        Words from the Heart
+      </p>
+
+
+      <div
+        class="flip-card"
+        id="flipCard"
+        tabindex="0"
+        role="button"
+        aria-label="Flip greeting card"
+      >
+
+        <div class="flip-inner">
+
+          <!-- FRONT -->
+
+          <div class="card-face card-front">
+
+            <div class="card-decoration top-left">
+              ✦
+            </div>
+
+            <div class="card-decoration top-right">
+              ✦
+            </div>
+
+            <div class="mini-rakhi">
+
+              <div class="mini-center">
+                ॐ
+              </div>
+
+            </div>
+
+            <p>To my Best sibling in the world
+
+            </p>
+
+            <h2>
+              Happy
+              <span>Raksha Bandhan</span>
+            </h2>
+
+            <div class="card-line"></div>
+
+            <p class="tap-text">
+              Tap to turn it over
+            </p>
+
+          </div>
+
+
+          <!-- BACK -->
+
+          <div class="card-face card-back">
+
+            <p class="card-to">
+              Dear <strong id="cardName">Sibling</strong>,
+            </p>
+
+            <p class="personal-message" id="personalMessage">
+              Life lo enno moments lo naku oka sister unte bagundu ani anukunna...Koncham late ga aa devudu respond ayina poni naku oka Bangaram ni iccaru nenu ayithe ninnu eppatiki duram chesukonu...
+            </p>
+
+            <div class="card-divider">
+              ✦
+            </div>
+
+            <h3>
+              Happy Raksha Bandhan ❤️
+            </h3>
+
+            <p class="signature">
+              With love, always.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <p class="flip-hint">
+        Tap the card to turn it over
+      </p>
+
+    </section>
+
+
+    <!-- FINAL -->
+
+    <section class="final-section">
+
+      <div class="final-content">
+
+        <div class="heart-animation">
+          ♥
+        </div>
+
+        <h2>
+          Some bonds are
+          <span>forever.</span>
+        </h2>
+
+        <p>
+          “Dhooram entha unna, mana bond eppatiki dooram kaadu ❤️
+Ee Raksha Bandhan ki kalisi celebrate cheyyalekapoyina, naa heart lo nuvvu eppudu daggare.""
+        </p>
+
+        <div class="final-rakhi">
+          ✦
+        </div>
+
+        <p class="copyright">
+          Made with ❤️ for Raksha Bandhan
+        </p>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- Toast -->
+
+  <div
+    class="toast"
+    id="toast"
+  >
+    ✨ Rakhi tied with love!
+  </div>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
